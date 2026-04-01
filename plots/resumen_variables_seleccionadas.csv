@@ -1,0 +1,5 @@
+Variable,Correlación con casos,Hipótesis
+reanalysis_temp_k,0.1517,Temperatura promedio - Factor biológico crítico para reproducción del mosquito (15-35°C)
+reanalysis_relative_humidity_percent,-0.1344,Humedad relativa - Prolonga supervivencia del mosquito y acelera desarrollo larval
+precipitation_amt_mm,-0.0406,"Precipitación - Genera criaderos (agua estancada), lag óptimo detectado"
+ndvi,-0.2,Vegetación (NDVI) - Aporta información sobre cobertura vegetal y microclimas favorables
